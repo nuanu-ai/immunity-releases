@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/nuanu-ai/immunity-releases/security/advisories/new
     about: A flaw in a build or in the update path is reported privately.
   - name: Detection core
-    url: https://github.com/nuanu-ai/immune/issues
+    url: https://github.com/nuanu-ai/immunity-core/issues
     about: What Immune detects and how it decides is discussed in the core's repository.

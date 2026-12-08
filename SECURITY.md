@@ -17,4 +17,4 @@ Reports are taken against the latest release.
 - The feed or an archive can be replaced by someone who is not a maintainer.
 - The installer or an update leaves something that runs as root in a place another account can write.
 
-A flaw in the detection core itself belongs in its own repository: https://github.com/nuanu-ai/immune/security.
+A flaw in the detection core itself belongs in its own repository: https://github.com/nuanu-ai/immunity-core/security.
